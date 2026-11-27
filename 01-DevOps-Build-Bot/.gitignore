@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Build/cache
+.pytest_cache/
+.mypy_cache/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Certificates / private keys
+*.pfx
+*.pem
+*.key
+# BuildBot runtime data and generated artifacts
+.env
+*.db
+*.sqlite
+*.sqlite3
+shared_builds/
+artifacts/
+
+# Test and coverage output
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Runtime / debug output
+*.log

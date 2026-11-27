@@ -1,0 +1,52 @@
+{
+  "build_definitions": [
+    {
+      "id": "demo-hotfix",
+      "name": "Demo Hotfix",
+      "repository": "https://github.com/example-owner/BuildBot-Demo-Hotfix",
+      "jenkins_job": "BuildBot-Demo-Hotfix",
+      "branches": [
+        "main",
+        "master",
+        "trunk"
+      ],
+      "description": "Demo repository 1: success/failure/abort scenarios."
+    },
+    {
+      "id": "demo-temp",
+      "name": "Demo Temp Build",
+      "repository": "https://github.com/example-owner/BuildBot-Demo-Temp",
+      "jenkins_job": "BuildBot-Demo-Temp",
+      "branches": [
+        "main",
+        "master",
+        "trunk"
+      ],
+      "description": "Demo repository 2."
+    },
+    {
+      "id": "demo-agent",
+      "name": "Demo Agent Build",
+      "repository": "https://github.com/example-owner/BuildBot-Demo-Agent",
+      "jenkins_job": "BuildBot-Demo-Agent",
+      "branches": [
+        "main",
+        "master",
+        "trunk"
+      ],
+      "description": "Demo repository 3."
+    },
+    {
+      "id": "demo-release",
+      "name": "Demo Release Build",
+      "repository": "https://github.com/example-owner/BuildBot-Demo-Release",
+      "jenkins_job": "BuildBot-Demo-Release",
+      "branches": [
+        "main",
+        "master",
+        "trunk"
+      ],
+      "description": "Demo repository 4."
+    }
+  ]
+}
